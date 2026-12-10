@@ -1,0 +1,10 @@
+{
+  "name": "summit-renderer",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {}
+}

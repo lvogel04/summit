@@ -1,0 +1,18 @@
+base_model: Qwen/Qwen2.5-Coder-7B-Instruct   # swap for current Qwen coder / Qwen3 8B
+data:
+  train: data/processed/sft_train.jsonl        # {"messages": [...]} per line
+  eval: data/processed/sft_eval.jsonl
+  max_seq_len: 4096
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+optim:
+  lr: 2.0e-4
+  warmup_steps: 50
+  epochs: 2
+  micro_batch_size: 4
+  grad_accum: 8
+  weight_decay: 0.0
+output_dir: runs/sft

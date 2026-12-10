@@ -1,0 +1,30 @@
+[project]
+name = "summit"
+version = "0.1.0"
+description = "Post-training Qwen (LoRA) to write Strudel EDM/house"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "librosa>=0.10",
+    "soundfile>=0.12",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+# Audio embeddings for the reward (CLAP). Runs fine on a Mac.
+embed = ["torch>=2.3", "transformers>=4.44"]
+# Training + rollouts. vLLM needs Linux + CUDA: install this on the GPU box.
+train = ["torch>=2.3", "transformers>=4.44", "peft>=0.12", "accelerate>=0.33", "vllm>=0.6"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/summit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

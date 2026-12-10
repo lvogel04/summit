@@ -1,0 +1,30 @@
+# v0 reward: gates x (kNN similarity to liked set + feature match - novelty penalty)
+
+render:
+  seconds: 32          # how much audio to render per sample
+  sample_rate: 44100
+  timeout_s: 60
+  max_workers: 8       # parallel node render processes
+  cache_dir: cache/renders
+
+gates:
+  min_seconds: 30.0
+  min_rms_db: -45.0      # below this = effectively silent
+  max_clip_frac: 0.001   # fraction of samples at |x| >= 0.999
+  bpm_range: [118, 132]  # house-ish; widen for other EDM
+
+embedder:
+  model: laion/larger_clap_music
+  window_s: 10.0
+  device: null           # null = auto (cuda > mps > cpu)
+
+index_path: data/processed/liked_index.npz
+
+reward:
+  knn_k: 5
+  w_similarity: 1.0
+  w_feature_match: 0.3
+  w_novelty: 1.0
+  novelty_threshold: 0.95  # cosine to nearest liked song above this is penalized
+  gate_fail_reward: -1.0
+  feature_match_keys: [bpm, rms_db, low_ratio]
