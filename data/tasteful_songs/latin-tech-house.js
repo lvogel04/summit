@@ -46,7 +46,7 @@ $: note("<g1 g1 eb1 [f1 d1]>")
   .orbit(2);
 
 // trumpet stabs: answer the bass on bars 2 and 4
-$: chord("<~ Gm7 ~ [Ebmaj7 D7]>")
+$: chord("<~ Gm7 ~ [Eb^7 D7]>")
   .voicing()
   .struct("~ ~ ~ x ~ x ~ ~ ~ ~ x ~ ~ x ~ ~")
   .s("gm_trumpet")

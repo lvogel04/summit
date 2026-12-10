@@ -42,7 +42,7 @@ $: note("<a1 a1 f1 [g1 e1]>")
   .orbit(2);
 
 // rave piano: stabs that push across the bar
-$: chord("<Am9 Am9 Fmaj7 [G6 E7]>")
+$: chord("<Am9 Am9 F^7 [G6 E7]>")
   .voicing()
   .struct("x ~ ~ x ~ ~ x ~ ~ ~ x ~ x ~ ~ ~")
   .s("gm_piano")
@@ -51,7 +51,7 @@ $: chord("<Am9 Am9 Fmaj7 [G6 E7]>")
   .orbit(2);
 
 // choir: slow gospel swell
-$: chord("<Am9 Am9 Fmaj7 G6>")
+$: chord("<Am9 Am9 F^7 G6>")
   .voicing()
   .s("gm_choir_aahs")
   .attack(0.8)

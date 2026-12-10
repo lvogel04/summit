@@ -52,7 +52,7 @@ $: note("<d1 d1 bb0 [c1 a0]>")
   .orbit(2);
 
 // organ stabs: short, on the last 16th push of the bar
-$: chord("<Dm7 Dm7 Bbmaj7 [C7 A7]>")
+$: chord("<Dm7 Dm7 Bb^7 [C7 A7]>")
   .voicing()
   .struct("~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ x ~ x")
   .s("gm_drawbar_organ")

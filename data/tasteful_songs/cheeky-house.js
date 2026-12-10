@@ -44,7 +44,7 @@ $: note(
   .orbit(2);
 
 // rave piano on the skip
-$: chord("<Em9 Em9 Cmaj7 [D6 B7]>")
+$: chord("<Em9 Em9 C^7 [D6 B7]>")
   .voicing()
   .struct("~ ~ ~ x ~ ~ x ~ ~ ~ ~ x ~ ~ ~ ~")
   .swingBy(1 / 3, 8)

@@ -40,7 +40,7 @@ $: note("a1 a1 a2 a1 c2 a1 g2 a1 a1 e2 a1 a2 c3 a1 g1 [a1 a2]")
   .orbit(2);
 
 // stab: one minor chord hit every other bar, washed in delay
-$: chord("<Am7 ~ Fmaj7 ~>")
+$: chord("<Am7 ~ F^7 ~>")
   .voicing()
   .struct("~ ~ ~ x ~ ~ ~ ~")
   .s("supersaw")

@@ -16,9 +16,9 @@ let cpm = 135 / 4;
 // these are just from the original song by grimes ai
 samples(
   {
-    vox: "vox_chorus.wav",
+    vox: 'vox_chorus.wav',
   },
-  "https://raw.githubusercontent.com/kai-xi/music4machines/main/samples/",
+  'https://raw.githubusercontent.com/kai-xi/music4machines/main/samples/',
 );
 
 let drums = stack(

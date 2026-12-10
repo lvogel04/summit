@@ -35,7 +35,7 @@ $: note("<f1 f1 db1 [eb1 c1]>")
   .orbit(2);
 
 // chopped strings: 8th-note stabs, filter does the work
-$: chord("<Fm9 Fm9 Dbmaj7 [Eb6 C7]>")
+$: chord("<Fm9 Fm9 Db^7 [Eb6 C7]>")
   .voicing()
   .struct("~ x x ~ x ~ x x")
   .s("gm_string_ensemble_1")

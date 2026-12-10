@@ -6,7 +6,7 @@
 
 setcpm(128 / 4);
 
-const chords = "<Cm9 Abmaj7 Ebmaj7 Bb6>";
+const chords = "<Cm9 Ab^7 Eb^7 Bb6>";
 
 // drums
 $: s("bd*4")

@@ -1,10 +1,10 @@
 // "Pump Up The Jam" - Work In Progress
 // song @by Technotronic
 // script @by eefano
-const pickRestart = register("pickRestart", (arr, pat) =>
+const pickRestart = register('pickRestart', (arr, pat) =>
   pat.pick(arr.map((x) => x.restart(pat.collect().fmap((v) => v + 1)))),
 );
-const as = register("as", (mapping, pat) => {
+const as = register('as', (mapping, pat) => {
   mapping = Array.isArray(mapping) ? mapping : [mapping];
   return pat.fmap((v) => {
     v = Array.isArray(v) ? v : [v, 0];

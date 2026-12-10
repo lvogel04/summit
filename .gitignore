@@ -13,3 +13,7 @@ data/processed/*
 !data/processed/.gitkeep
 *.wav
 *.npz
+
+# renderer
+renderer/.cache/
+renders/

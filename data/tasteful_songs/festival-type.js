@@ -40,7 +40,7 @@ $: note("<g1 g1 eb1 [f1 d1]>")
   .orbit(2);
 
 // rave stab: one-hit minor 7 chord, moved around the bar
-$: chord("<Gm7 Gm7 Ebmaj7 [F7 D7]>")
+$: chord("<Gm7 Gm7 Eb^7 [F7 D7]>")
   .voicing()
   .struct("x ~ ~ x ~ ~ x ~ ~ x ~ ~ x ~ x ~")
   .s("square, sawtooth")
@@ -52,7 +52,7 @@ $: chord("<Gm7 Gm7 Ebmaj7 [F7 D7]>")
   .orbit(2);
 
 // pad lift: open with the slider
-$: chord("<Gm9 Gm9 Ebmaj9 F6>")
+$: chord("<Gm9 Gm9 Eb^9 F6>")
   .voicing()
   .s("supersaw")
   .attack(0.4)

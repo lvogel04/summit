@@ -56,7 +56,7 @@ $: n(irand(8).segment(16))
   .orbit(2);
 
 // pad: breathing drone, very low in the mix
-$: chord("<Em9 Em9 Cmaj7 D6>")
+$: chord("<Em9 Em9 C^7 D6>")
   .voicing()
   .s("gm_pad_warm")
   .attack(1)

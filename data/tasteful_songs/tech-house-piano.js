@@ -39,7 +39,7 @@ $: note("<g1 g1 eb1 [f1 d1]>")
   .orbit(2);
 
 // piano stabs: chord on the offbeats, syncopated push at the end of the bar
-$: chord("<Gm9 Gm9 Ebmaj7 [F Dm7]>")
+$: chord("<Gm9 Gm9 Eb^7 [F Dm7]>")
   .voicing()
   .struct("~ x ~ x ~ x ~ ~ ~ x ~ x ~ ~ x ~".slow(2))
   .s("gm_piano")

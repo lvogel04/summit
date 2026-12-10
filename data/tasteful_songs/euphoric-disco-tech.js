@@ -34,7 +34,7 @@ $: note("<a1 a1 f1 [g1 e1]>")
   .orbit(2);
 
 // strings: sustained chords
-$: chord("<Am9 Am9 Fmaj7 [G6 E7]>")
+$: chord("<Am9 Am9 F^7 [G6 E7]>")
   .voicing()
   .s("gm_synth_strings_1")
   .attack(0.1)
@@ -44,7 +44,7 @@ $: chord("<Am9 Am9 Fmaj7 [G6 E7]>")
   .orbit(2);
 
 // string swell: rises into bar 4
-$: chord("<Am9 Am9 Fmaj7 G6>")
+$: chord("<Am9 Am9 F^7 G6>")
   .voicing()
   .add(note(12))
   .s("gm_synth_strings_1")

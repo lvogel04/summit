@@ -48,7 +48,7 @@ $: note("<a0 a0 f0 [g0 e0]>")
   .orbit(2);
 
 // square stabs: chord drops a few semitones as it decays
-$: chord("<Am7 ~ Fmaj7 [~ E7]>")
+$: chord("<Am7 ~ F^7 [~ E7]>")
   .voicing()
   .struct("~ ~ ~ x ~ ~ x ~")
   .s("square")

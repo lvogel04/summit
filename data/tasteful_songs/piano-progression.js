@@ -33,7 +33,7 @@ $: note("<d2 d2 bb1 [c2 a1]>")
   .orbit(2);
 
 // organ: short stabs on the offbeat
-$: chord("<Dm7 Dm7 Bbmaj7 [C A7]>")
+$: chord("<Dm7 Dm7 Bb^7 [C A7]>")
   .voicing()
   .struct("[~ x]*4")
   .s("gm_drawbar_organ")
@@ -44,7 +44,7 @@ $: chord("<Dm7 Dm7 Bbmaj7 [C A7]>")
   .orbit(2);
 
 // piano: one long chord per bar, held
-$: chord("<Dm9 Dm9 Bbmaj9 [C6 A7]>")
+$: chord("<Dm9 Dm9 Bb^9 [C6 A7]>")
   .voicing()
   .s("gm_piano")
   .room(0.6)
@@ -62,7 +62,7 @@ _$: n(
   .orbit(2);
 
 // choir oohs
-$: chord("<Dm9 ~ Bbmaj9 ~>")
+$: chord("<Dm9 ~ Bb^9 ~>")
   .voicing()
   .add(note(12))
   .s("gm_voice_oohs")
