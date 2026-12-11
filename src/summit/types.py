@@ -40,6 +40,19 @@ class Completion:
     n_tokens: int
 
 @dataclass
+class EvalRecord:
+    prompt_id: str
+    sample_index: int
+    passed: bool
+    first_failure: str | None   
+    failure_kind: str | None
+    failure_reason: str | None 
+    finish_reason: str
+    n_tokens: int
+    gates: dict[str, GateResult] = field(default_factory=dict)
+    render: RenderResult | None = None
+
+@dataclass
 class ModelConfig:
     name: str
     revision: str | None
