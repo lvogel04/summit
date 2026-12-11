@@ -24,4 +24,35 @@ class RenderResult:
     rms: float | None
     render_ms: float | None
 
+@dataclass
+class Prompt:
+    id: str
+    task: str
+
+
+@dataclass 
+class Completion:
+    prompt_id: str
+    sample_index: int
+    raw_text: str
+    extracted_code: str | None
+    finish_reason: str
+    n_tokens: int
+
+@dataclass
+class ModelConfig:
+    name: str
+    revision: str | None
+    dtype: str = "bfloat16"
+    max_model_len: int = 8192
+
+@dataclass
+class SamplingConfig:
+    n: int = 8
+    temperature: float = 0.9
+    top_p: float = 0.95
+    max_tokens: int = 2048
+    seed: int = 0
+
+
 

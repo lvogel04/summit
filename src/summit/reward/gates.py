@@ -157,3 +157,23 @@ def check_render(render_result: RenderResult | None) -> GateResult:
 
     return result(True, "model")
 
+def check_quality(render_result: RenderResult | None) -> GateResult:
+    '''deterministically checks the quality and complexity of the music'''
+    metadata = render_metadata(render_result)
+    flags = render_flags(metadata)
+    def result(passed: bool, kind: str, reason: str | None = None) -> GateResult:
+        return GateResult(passed=passed, kind=kind, reason=reason, flags=flags, metadata=metadata)
+    
+    if render_result.haps < 80:
+        return result(False, "model", "not_enough_events")
+
+    # clipping and other_warnings stay in flags (logged) but don't fail the gate
+    blocking = [f for f in flags if f not in ("clipping", "other_warnings")]
+    if blocking:
+        return result(False, "model", "contains_flags")
+
+    return result(True, "model")
+    
+
+
+

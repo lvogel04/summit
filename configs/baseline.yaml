@@ -1,0 +1,7 @@
+model: Qwen/Qwen2.5-Coder-7B-Instruct
+dtype: "bfloat16"
+max_model_len: 8192
+revision: null
+system_prompt: data/prompts/system/baseline.md
+prompts: data/prompts/baseline.jsonl
+sampling: { n: 1, temperature: 0.9, top_p: 0.95, max_tokens: 2048, seed: 0 }
