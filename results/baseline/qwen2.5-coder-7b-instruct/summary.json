@@ -1,0 +1,85 @@
+{
+  "samples": 100,
+  "scored": 18,
+  "infra_failures": {
+    "count": 82,
+    "reasons": {
+      "rendered_cli": 82
+    }
+  },
+  "passed": 0,
+  "pass_rate": 0.0,
+  "prompts": {
+    "count": 18,
+    "pass_at_n": 0.0,
+    "all_pass": 0.0,
+    "mixed": 0.0,
+    "none_pass": 1.0
+  },
+  "funnel": {
+    "extract": {
+      "reached": 18,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "reasons": {
+        "no_code_block": 18
+      }
+    },
+    "code": {
+      "reached": 0,
+      "passed": 0,
+      "pass_rate": null,
+      "reasons": {}
+    },
+    "render": {
+      "reached": 0,
+      "passed": 0,
+      "pass_rate": null,
+      "reasons": {}
+    },
+    "quality": {
+      "reached": 0,
+      "passed": 0,
+      "pass_rate": null,
+      "reasons": {}
+    }
+  },
+  "flags": {},
+  "finish_reasons": {
+    "stop": 82,
+    "length": 18
+  },
+  "n_tokens": {
+    "mean": 616.3,
+    "median": 290.5,
+    "min": 91,
+    "max": 2048
+  },
+  "passing_renders": {
+    "bpm": null,
+    "haps": null,
+    "peak": null,
+    "rms": null,
+    "render_ms": null
+  },
+  "per_prompt_passes": {
+    "base-002": 0,
+    "base-006": 0,
+    "base-011": 0,
+    "base-022": 0,
+    "base-039": 0,
+    "base-042": 0,
+    "base-048": 0,
+    "base-054": 0,
+    "base-057": 0,
+    "base-067": 0,
+    "base-072": 0,
+    "base-074": 0,
+    "base-077": 0,
+    "base-079": 0,
+    "base-082": 0,
+    "base-087": 0,
+    "base-091": 0,
+    "base-099": 0
+  }
+}
